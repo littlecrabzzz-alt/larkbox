@@ -4,7 +4,7 @@ go 1.24
 
 require (
 	github.com/gorilla/websocket v1.5.0
-	github.com/larksuite/oapi-sdk-go/v3 v3.13.0
+	github.com/larksuite/oapi-sdk-go/v3 v3.14.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
